@@ -1,0 +1,54 @@
+/* Simple responsive styles */
+:root{
+  --bg:#f8f8fb;
+  --card:#ffffff;
+  --accent:#0b6f5b;
+  --muted:#6b6b78;
+  --container:1100px;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing: border-box}
+body{margin:0;background:var(--bg);color:#111;line-height:1.6}
+.container{max-width:var(--container);margin:0 auto;padding:1.25rem}
+.site-header{background:#fff;box-shadow:0 2px 6px rgba(10,10,10,0.04);position:sticky;top:0;z-index:50}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0}
+.logo a{text-decoration:none;color:var(--accent);font-weight:600;font-size:1.25rem}
+.main-nav a{margin-left:1rem;text-decoration:none;color:var(--muted);font-weight:500}
+.hero{padding:2rem 0;background:linear-gradient(180deg,#fff,#f6fbf9)}
+.hero-inner{display:flex;gap:1.5rem;align-items:center}
+.hero-text{flex:1}
+.hero-text h2{font-size:2rem;margin:0 0 .5rem}
+.hero-text p{margin:.5rem 0}
+.btn{display:inline-block;padding:.6rem 1rem;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none;font-weight:600}
+.hero-3d{flex:1;min-height:300px;display:flex;align-items:center;justify-content:center}
+.flag-canvas{width:100%;height:320px;border-radius:8px;box-shadow:0 6px 24px rgba(10,10,10,0.08);background:#e9f6f0}
+
+/* Highlights */
+.highlights{padding:2rem 0}
+.facts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.75rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+.grid article{background:var(--card);border-radius:8px;overflow:hidden;box-shadow:0 6px 18px rgba(11,111,91,0.04)}
+.grid img{width:100%;height:160px;object-fit:cover;display:block}
+.grid h4{margin:.5rem 1rem}
+.grid p{margin:0 1rem 1rem;color:var(--muted)}
+
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.5rem}
+.gallery-grid img{width:100%;height:160px;object-fit:cover;border-radius:6px}
+
+/* Content pages */
+.content-page{padding:2rem 0}
+.content-page article{background:var(--card);padding:1.25rem;border-radius:8px;box-shadow:0 6px 18px rgba(10,10,10,0.03)}
+
+/* Footer */
+.site-footer{padding:1.25rem 0;margin-top:2rem;background:#fff;color:var(--muted)}
+.site-footer a{color:var(--accent);text-decoration:none}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero-inner{flex-direction:column}
+  .hero-3d{order:2}
+  .hero-text{order:1}
+  .flag-canvas{height:220px}
+}

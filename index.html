@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jordan — Discover the Hashemite Kingdom</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <meta name="description" content="Explore Jordan — history, culture, nature, cities and iconic sites like Petra, Wadi Rum and the Dead Sea.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">Jordan</a></h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="history.html">History</a>
+        <a href="culture.html">Culture</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Welcome to Jordan</h2>
+          <p>Discover the Hashemite Kingdom — from the rose-red city of Petra to the vast Sahara of Wadi Rum. Explore history, culture, nature, and modern life.</p>
+          <p class="cta"><a href="#highlights" class="btn">Explore Highlights</a></p>
+        </div>
+        <div class="hero-3d">
+          <canvas id="flagCanvas" class="flag-canvas" aria-label="3D waving flag of Jordan"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="container highlights">
+      <h3>Quick Facts</h3>
+      <ul class="facts">
+        <li><strong>Official name:</strong> Hashemite Kingdom of Jordan</li>
+        <li><strong>Capital:</strong> Amman</li>
+        <li><strong>Official language:</strong> Arabic (English widely used in business/tourism)</li>
+        <li><strong>Currency:</strong> Jordanian dinar (JOD)</li>
+        <li><strong>Independence:</strong> 25 May 1946</li>
+      </ul>
+
+      <h3>Top Destinations</h3>
+      <div class="grid">
+        <article>
+          <img src="https://source.unsplash.com/800x600/?petra" alt="Petra">
+          <h4>Petra</h4>
+          <p>The ancient Nabatean city carved into rose-red cliffs — Jordan's most iconic archaeological site.</p>
+        </article>
+        <article>
+          <img src="https://source.unsplash.com/800x600/?wadi-rum" alt="Wadi Rum">
+          <h4>Wadi Rum</h4>
+          <p>Vast desert landscapes, dramatic sandstone mountains and starry skies — a favorite for jeep safaris and camping.</p>
+        </article>
+        <article>
+          <img src="https://source.unsplash.com/800x600/?dead-sea" alt="Dead Sea">
+          <h4>Dead Sea</h4>
+          <p>The lowest point on Earth, famous for buoyant salty waters and mineral-rich mud.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about container">
+      <h3>Overview</h3>
+      <p>Jordan is a Middle Eastern country of great historical depth and diverse landscapes. It sits at the crossroads of Asia, Africa and Europe and has been home to many civilizations — from ancient Nabateans to Romans, Byzantines, Islamic dynasties and modern Arab states. Tourism, hospitality and archaeological heritage play central roles in Jordan's identity.</p>
+    </section>
+
+    <section class="gallery container">
+      <h3>Gallery</h3>
+      <div class="gallery-grid">
+        <img src="https://source.unsplash.com/800x600/?amman" alt="Amman city">
+        <img src="https://source.unsplash.com/800x600/?jerash" alt="Jerash ruins">
+        <img src="https://source.unsplash.com/800x600/?aqaba" alt="Aqaba beach">
+        <img src="https://source.unsplash.com/800x600/?mount-nebo" alt="Mount Nebo">
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Jordan — informational site. Flag rendered with WebGL. Images via Unsplash.</p>
+      <p><a href="https://en.wikipedia.org/wiki/Flag_of_Jordan" target="_blank" rel="noopener">About the flag</a></p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.152.0/build/three.min.js"></script>
+  <script src="js/flag3d.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
